@@ -8,7 +8,7 @@ PaOS is directed by Peter and written mostly by AI coding agents (Claude and Cod
 
 **Five ways in:**
 
-1. **Vision, docs and videos:** [the PaOS Forge website](https://paosforge.com/), the [roadmap](https://github.com/paosforge/paos/blob/main/docs/ROADMAP.md), and [Peter’s AI theory channel on YouTube](https://www.youtube.com/@AITheory-ev2mw) (the first PaOS video is still to come).
+1. **Vision, docs and videos:** [the PaOS Forge website](https://paosforge.com/), the [roadmap](https://github.com/paosforge/paos/blob/main/docs/ROADMAP.md), and [Peter’s AI theory channel on YouTube](https://www.youtube.com/@AITheory-ev2mw); first PaOS video: [Do we need a new OS?](https://youtu.be/eJJ9cAzfLzs).
 2. **The 0.1 simulator:** [explore the PaOS 0.1 Preview desktop in your browser](https://paosforge.com/simulator/). It is a design preview of planned behavior, not the real OS; best on a laptop or desktop.
 3. **The GUI preview VM:** coming. Real PaOS code in a virtual machine, running ahead of the hardware track; you link your own AI.
 4. **The real code:** [`paosforge/paos`](https://github.com/paosforge/paos), a read-only source preview published as dated snapshots. For reading now; download and install come later.

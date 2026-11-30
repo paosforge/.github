@@ -6,6 +6,8 @@ PaOS is directed by Peter and written mostly by AI coding agents (Claude and Cod
 
 > **Pre-0.1.** PaOS has been tested only on six specific machines in our lab. It is not installable on general hardware, and there are no downloads yet.
 
+AI readers, see [AI.md](https://github.com/paosforge/.github/blob/main/AI.md).
+
 **Five ways in:**
 
 1. **Vision, docs and videos:** [the PaOS Forge website](https://paosforge.com/), the [roadmap](https://github.com/paosforge/paos/blob/main/docs/ROADMAP.md), and [Peter’s AI theory channel on YouTube](https://www.youtube.com/@AITheory-ev2mw); first PaOS video: [Do we need a new OS?](https://youtu.be/eJJ9cAzfLzs).
